@@ -15,6 +15,9 @@ After being placed phantomcatcher needs some time to charge up. While phantomcat
 Time it gets to charge is defined in a config file of the datapack. \
 Default: 3 in-game days
 
+![charges](https://github.com/user-attachments/assets/8e9e9619-c551-4b0d-a07a-dd383d187db4)
+
+
 ## Sounds
 For now phantomacatcher reuses vanilla sounds
 
