@@ -5,4 +5,4 @@ There are no tools to truely add new item using datapacks. But there are tools w
 
 ## List of items
 
-- Phantomcatcher (WIP)
+- [Phantomcatcher](https://github.com/SilentPaltos/phantomcatcher/wiki/Phantomcatcher)
