@@ -3,4 +3,4 @@ Here you can find all about Phantomcatcher
 
 - [Items](https://github.com/SilentPaltos/phantomcatcher/wiki/Items)
 - Commands(Functions) (WIP)
-- Configuratin datapack
+- [Config](https://github.com/SilentPaltos/phantomcatcher/wiki/Configurating-datapack)
